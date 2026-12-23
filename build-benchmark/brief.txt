@@ -1,0 +1,8 @@
+Build an inventory module for an e-commerce company that has excess stock on some products and stockouts on others. Use TypeScript with Node built-ins only (no npm install).
+
+Create in the current folder:
+1. inventory.ts: reusable functions: average daily sales, std dev, safety stock (z=1.65), reorder point, days of cover, reorder quantity rounded up to case pack, and classification of stockout risk (HIGH if cover < lead time, MEDIUM if stock position <= reorder point, else LOW) and movement (FAST/NORMAL/SLOW/DEAD).
+2. stockout.ts: takes a product list with 30 days of sales and returns at-risk products sorted by urgency with recommended reorder qty and revenue at risk.
+3. check.ts: 8 sample products covering every risk and movement case; prints the results as a table.
+
+Run `node check.ts` to verify it works and fix any errors. Then explain to me what you built, the formulas used, and what the sample results show.
